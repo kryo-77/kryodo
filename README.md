@@ -59,6 +59,17 @@ Here's the servo pan tilt mechanism:
 - `cad` folder contains all cad files like .stl, .step, .f3z (fusion360).
 - `firmware` folder contains two files: `main.ino` for ESP32-DevKit-V1 & `cam.ino` for ESP32-CAM module.
 
+## UPDATES
+**12 DEC 2026**: Added mounts and holes for wires to pass through, and extended legs from main body so motors have some space from each other.
+
+<img width="877" height="716" alt="{4B8326DB-414C-40DF-ADA6-E6CD8108DD22}" src="https://github.com/user-attachments/assets/b210bb19-7fad-439d-8516-68279b8f02a6" />
+
+## Assembly
+Screws required: (10x) M3 30mm screws, (12x) M2 screws (10-20mm)
+
+
+
+
 ## Firmware
 
 Proper firmware is remaning as I've not yet assembled the robot physically.
@@ -81,7 +92,7 @@ A PCB is optional as I've only used full boards for all the electronic component
 | 6 | ESP32-CAM with MB | 1 | Camera, video stream to PC | ₹729 | ~$7.78 | [Robu](https://robu.in/product/esp32-cam-mb-wifi-bluetooth-development-board-with-ov2640-camera-micro-usb-connection-to-serial/) |
 | 7 | 1.3in OLED | 1 | Cosmetic display | ₹369 | ~$3.94 | [Robu](https://robu.in/product/1-3-inch-i2c-iic-oled-4-pin-lcd-module-4pin-with-vcc-gnd-blue/) |
 | 8 | 1.3in OLED | 1 | Cosmetic display | ₹189 | ~$2.02 | [Robu](https://robu.in/product/blue-oled-display-module/) |
-| 9 | WS2812B LEDs | NA | Lighting effects | NA | NA | NA |
+| 9 | WS2812B LEDs | 1 | Lighting effects | ₹249 | 2.69 | [Amazon](https://www.amazon.in/InLightss-Ws2812b-Flexible-Individual-Addressable/dp/B0CXVKBRM8) |
 | 10 | 300RPM Motor | 2 | Wheel drive, speed feedback | ₹1500 | ~$16.01 | [Robokits](https://robokits.co.in/motors/encoder-dc-servo/high-torque-12v-dc-encoder-motor/dc-12v-300rpm-high-torque-quad-encoder-motor) |
 | 11 | BTS7960 Motor Driver | 2 | Motor control | ₹330 | ~$3.52 | [Robokits](https://robokits.co.in/motor-drives-drivers/dc-motor-driver/bts7960-high-power-driver-module-43a?products_id=1859:537de305e941fccdbba5627e3eefbb24/) |
 | 12 | MPU6050 | 1 | Orientation, motion sensing | ₹450 | ~$4.80 | [Robu](https://robu.in/product/mpu6050hmc5883lbmp180-10dof-3-axis-gyro-3-axis-acceleration-3-axis-magnetic-field-air-pres/) |
@@ -91,6 +102,6 @@ A PCB is optional as I've only used full boards for all the electronic component
 Many changes are still needed for mounts such as servos and the motors. Thickness of leg also needs adjusting which can only be done once motor arrives as datasheet is not accurate.
 
 ## To-do
-- Work on mounts
+- Work on mounts (!!DONE!!)
 - Update wiring schem to include encoder motor wires
 - Make a proper controller for the bot 
