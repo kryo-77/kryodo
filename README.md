@@ -65,8 +65,26 @@ Here's the servo pan tilt mechanism:
 <img width="877" height="716" alt="{4B8326DB-414C-40DF-ADA6-E6CD8108DD22}" src="https://github.com/user-attachments/assets/b210bb19-7fad-439d-8516-68279b8f02a6" />
 
 ## Assembly
-Screws required: (10x) M3 30mm screws, (12x) M2 screws (10-20mm)
+Screws required: (10x) M3 30mm screws, (16x) M2 screws (10-20mm)
+**These are screws excluding the ones which come with servo, motors and mount brackets for them.**
 
+### Back side of body (2 parts- body main and body cover)  
+4x M2 screws go in the high-lighted area.
+
+<img width="413" height="345" alt="{B161B971-B0EA-4B76-BCDF-6CAD368E4015}" src="https://github.com/user-attachments/assets/6f57600e-34bf-45fc-87aa-b0920dc4abaa" />
+
+### Head (3 parts- head main, head cover, head under)
+4x M2 screws go in the highlighted area for head main and head cover parts: 
+
+<img width="1192" height="357" alt="{F569B6D4-77F6-4792-9A29-2EA207DFD8B5}" src="https://github.com/user-attachments/assets/ecbe9669-861b-476b-ae64-ef84b5560b08" />
+
+4x M2 screws go in the highlighted area for head main and head under part:
+
+<img width="1166" height="389" alt="{D978405C-6542-4452-9373-F75AC56F8DFE}" src="https://github.com/user-attachments/assets/8fd869f2-8f00-4986-9246-ef810e08a4cd" />
+
+10x M3 screws (30mm) go in the highlighted area for legs and main body (5x screws left and 5x right side):
+
+<img width="951" height="546" alt="{74CBB777-14DC-40BC-B02D-C502870094EC}" src="https://github.com/user-attachments/assets/67796d6a-e337-4ffa-80c6-aeb84a79989c" />
 
 
 
