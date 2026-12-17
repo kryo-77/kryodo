@@ -109,7 +109,7 @@ A PCB is optional as I've only used full boards for all the electronic component
 | 5 | PCA9685 | 1 | Servo control | ₹249 | ~$2.66 | [Robu](https://robu.in/product/16-channel-12-bit-pwmservo-driver-i2c-interface-pca9685-arduino-raspberry-pi/) |
 | 6 | ESP32-CAM with MB | 1 | Camera, video stream to PC | ₹729 | ~$7.78 | [Robu](https://robu.in/product/esp32-cam-mb-wifi-bluetooth-development-board-with-ov2640-camera-micro-usb-connection-to-serial/) |
 | 7 | 1.3in OLED | 1 | Cosmetic display | ₹369 | ~$3.94 | [Robu](https://robu.in/product/1-3-inch-i2c-iic-oled-4-pin-lcd-module-4pin-with-vcc-gnd-blue/) |
-| 8 | 1.3in OLED | 1 | Cosmetic display | ₹189 | ~$2.02 | [Robu](https://robu.in/product/blue-oled-display-module/) |
+| 8 | 0.91in OLED | 1 | Cosmetic display | ₹189 | ~$2.02 | [Robu](https://robu.in/product/blue-oled-display-module/) |
 | 9 | WS2812B LEDs | 1 | Lighting effects | ₹249 | 2.69 | [Amazon](https://www.amazon.in/InLightss-Ws2812b-Flexible-Individual-Addressable/dp/B0CXVKBRM8) |
 | 10 | 300RPM Motor | 2 | Wheel drive, speed feedback | ₹1500 | ~$16.01 | [Robokits](https://robokits.co.in/motors/encoder-dc-servo/high-torque-12v-dc-encoder-motor/dc-12v-300rpm-high-torque-quad-encoder-motor) |
 | 11 | BTS7960 Motor Driver | 2 | Motor control | ₹330 | ~$3.52 | [Robokits](https://robokits.co.in/motor-drives-drivers/dc-motor-driver/bts7960-high-power-driver-module-43a?products_id=1859:537de305e941fccdbba5627e3eefbb24/) |
