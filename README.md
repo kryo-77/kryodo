@@ -30,7 +30,7 @@ I wanted to make something like that but on my own, but it felt too complex the 
 ## How it works
 
 A ESP32-DevKit-V1 controls these things:
-- 2x MPU6050 - tilt measure
+- 1x MPU6050 - tilt measure
 - 2x BTS7960 motor driver - for 2x 300rpm motors.
 - Motors also have encoders which give me position and proper speed feedback. I plan to use this to make a digital model and have it update real time.
 - 1x PCA9685 - connects with 4 servos (2x MG996R & 2x SG90)
