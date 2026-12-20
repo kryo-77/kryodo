@@ -100,6 +100,7 @@ Proper firmware is remaning as I've not yet assembled the robot physically.
 ## Wiring schematic
 
 ![Wiring schem](images/wiring_schem.png)
+![Wiring schem_motors](images/wiring_schem_motors.png.png)
 
 A PCB is optional as I've only used full boards for all the electronic components. They're all connected together using jumper wires.
 
