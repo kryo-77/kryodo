@@ -32,12 +32,14 @@ I wanted to make something like that but on my own, but it felt too complex the 
 
 A ESP32-DevKit-V1 controls these things:
 - 1x MPU6050 - tilt measure
-- 2x BTS7960 motor driver - for 2x 300rpm motors.
-- Motors also have encoders which give me position and proper speed feedback. I plan to use this to make a digital model and have it update real time.
+- 2x BTS7960 motor driver
+- 2x 300rpm motors.
 - 1x PCA9685 - connects with 4 servos (2x MG996R & 2x SG90)
 - WS2812b leds - cosmetic
 - 0.91in oled - cosmetic
 - 1.3in oled - cosmetic
+
+_(Why encoder motors: Motors also have encoders which give me position and proper speed feedback. Normal motors also have slight differeneces from each other which makes tuning more tedious so having proper feedback helps. Also it helps bot stand upright as the MPU6050 can detect it standing up but not if its staying in one place.I plan to use this to make a digital model and have it update real time.)_
 
 The two oleds are on different pins on the devkit so they dont interfere with each other as they share the same address.
 
